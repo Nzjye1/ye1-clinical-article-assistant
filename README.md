@@ -204,6 +204,8 @@ npx skills update --global --source Nzjye1/ye1-clinical-article-assistant
 
 ## 一项研究可以有多篇稿件
 
+手里有一批病例，还没确定先做哪一题？可以用 [Ye1 病例选题助手](https://github.com/Nzjye1/ye1-case-research-topics) 判断哪些问题值得单做、哪些适合合写。它需要[单独安装](https://github.com/Nzjye1/ye1-case-research-topics#install)，不在这 15 项合集中。
+
 总入口分别识别研究、稿件、版本和投稿轮次。沿用已确认的方案、结果表、图件、文献和作者决定，保留仍有疑问的事项。不同文章即使来自同一批数据，也要按实际归属使用材料。
 
 - **分析转写作**　保留方案原定的设计与实际使用的方法。正文采用真正完成的分析和对应版本的汇总表。
