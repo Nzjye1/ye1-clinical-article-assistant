@@ -4,7 +4,46 @@
 
 **1 个总入口，14 个可独立安装的专业 Skill。** 总入口根据已有方案、数据、统计结果、稿件或审稿意见判断当前进度，把同一篇文章的材料和已确认事项交给对应工具。可以只处理一个环节，也可以在条件具备时连续推进。
 
-[**安装全部 15 项**](#install) · [按需安装](#select) · [工具目录](#tools) · [不同 Agent](#agents) · [检查与更新](#manage)
+[**看示例**](#example) · [复制提问](#try) · [**安装全部 15 项**](#install) · [按需安装](#select) · [工具目录](#tools) · [不同 Agent](#agents) · [检查与更新](#manage)
+
+<a name="example"></a>
+
+## 614 条电话记录，论文里该写多少人？
+
+一份出院表、一份拨号日志和一段初稿，已经可以开始。先看每行记录代表谁，再检查正文里的人数和结论。下面用同一组**模拟数据**展示几个环节，你可以从手头已有的材料开始。
+
+| 手上有什么 | 先做哪件事 | 打开对应成果 |
+|---|---|---|
+| 只有研究问题 | 定义什么算完成一次随访 | [研究方案与收数表](https://github.com/Nzjye1/ye1-clinical-study-design#example) |
+| 出院表和拨号日志 | 排除 80 条窗外记录，把余下 534 条归并到 400 人 | [多表整理示例](https://github.com/Nzjye1/ye1-clinical-data-organizing#example) |
+| 每人一行的分析表 | 比较两组的完成比例，再看调整后的关联 | [结果表](https://github.com/Nzjye1/ye1-clinical-analysis-python#example) · [双面板图](https://github.com/Nzjye1/ye1-medical-research-figure#example) |
+| 已有回归结果 | 说明参照组、效应量和区间 | [方法和结果段](https://github.com/Nzjye1/ye1-paper-writing#example) |
+| 已有稿件和意见 | 核对分母和结论，再逐条修改 | [批注稿](https://github.com/Nzjye1/ye1-paper-review#example) · [修订稿与回复信](https://github.com/Nzjye1/ye1-paper-revision#example) |
+
+**如果已经有稿件**，可以直接交给总入口检查。需要处理的文件留在获准环境，实际可调用的工具取决于当前 Agent 的安装和权限。
+
+<a name="try"></a>
+
+### 安装后可以这样问
+
+```text
+我有出院表和电话记录，想比较预约与未预约两组的随访完成情况。先核对人数，再用汇总结果起草结果段。每一步都保留依据。
+```
+
+<details>
+<summary>再看两种问法</summary>
+
+```text
+我已有初稿和结果表。只核对摘要与表 1 的人数和比例，发现不一致时指出具体位置。
+```
+
+```text
+这是第二轮审稿意见和上次回复。请沿用编辑看到的版本，判断哪些意见需要补分析，先处理材料已经齐全的部分。
+```
+
+</details>
+
+[查看安装指令](#install)
 
 ## 总入口如何使用已有材料
 
@@ -16,17 +55,32 @@
 
 ## 安装全部 15 项
 
-### 方式一 · 执行命令
+把这条指令发给支持安装 Skill 的 AI 助手。整套包含总入口和 14 个专业 Skill。
+
+```text
+请从 https://github.com/Nzjye1/ye1-clinical-article-assistant 安装 Ye1 临床文章助手总入口和全部 14 项专业 Skill。先核对已有来源和本地修改，避免覆盖。完成后按名称核对 15 项，列出实际装好和仍缺的项目。
+```
+
+### 只装总入口
+
+下面两条指令任选一条。总入口负责判断进度和建议下一步，专业工具按需另装。
+
+**[SkillHub](https://skillhub.cn/skills/user_016da6f4/ye1-clinical-article-assistant)**
+
+```text
+请根据 https://skillhub.cn/install/skillhub.md，安装 @user_016da6f4/ye1-clinical-article-assistant。
+```
+
+**GitHub**
+
+```text
+请从 https://github.com/Nzjye1/ye1-clinical-article-assistant 只安装「Ye1 临床文章助手」总入口（ye1-clinical-article-assistant），不加装其他工具。先核对已有版本，保留本地修改。装好后请回读总入口的来源和版本。
+```
+
+### 用命令行装齐 15 项
 
 ```bash
 npx skills add Nzjye1/ye1-clinical-article-assistant --skill "*"
-```
-
-### 方式二 · 直接交给 Agent
-
-```text
-请从这个仓库安装 Ye1 临床文章助手和全部 14 项配套 Skill，核对是否装齐 15 项。
-https://github.com/Nzjye1/ye1-clinical-article-assistant
 ```
 
 在目标项目目录打开终端。命令行方式需要 [Node.js 22.20.0 或更高版本](https://github.com/vercel-labs/skills#readme)。`--skill "*"` 选择本仓库中的全部 Skill，安装时按提示选择目标 Agent。安装完成后可用 [已安装清单](#manage) 核对。
